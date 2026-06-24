@@ -1,0 +1,25 @@
+# Ignore OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / agent temp files
+*.tmp.*
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.claude/
+.cursor/
+.vscode/
+
+# Python (if anyone adds tooling)
+__pycache__/
+**/__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# No build artifacts expected, but just in case
+node_modules/
+dist/
+build/
